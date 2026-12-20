@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Thoughtful wedding, birthday, engagement and farewell planning across India.">
+    <title>Magizh &amp; Co. — Make it a day to remember</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/style.css" rel="stylesheet">
+</head>
+<body id="top">
+    <nav class="site-nav navbar-expand-lg" aria-label="Main navigation">
+        <div class="container nav-container">
+            <div class="nav-shell">
+                <a class="brand-lockup" href="#top">
+                    <span class="brand-seal" aria-hidden="true">✿</span>
+                    <span class="brand-copy"><strong>magizh<span>.</span></strong><small>EVENTS &amp; GATHERINGS</small></span>
+                </a>
+                <button class="nav-menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                    <span></span><span></span>
+                </button>
+                <div class="collapse navbar-collapse nav-collapse" id="mainNavigation">
+                    <div class="nav-links">
+                        <a class="nav-link" href="#celebrations">Celebrations</a>
+                        <a class="nav-link" href="#our-way">About us</a>
+                    </div>
+                    <button class="nav-booking" type="button" data-open-planner>Tell us your plans <span aria-hidden="true">↗</span></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> WEDDINGS, BIRTHDAYS &amp; FAMILY GATHERINGS</p>
+                    <h1>Your people.<br><em>Your kind</em><br>of celebration.</h1>
+                    <p class="hero-intro">From a family wedding to a farewell with your favourite people, we plan the details so you can enjoy the day.</p>
+                    <div class="hero-actions">
+                        <a class="button button-dark" href="#celebrations">See what we plan <span aria-hidden="true">↓</span></a>
+                        <span class="hero-location"><span aria-hidden="true">⌖</span> Based in India</span>
+                    </div>
+                    <p class="hero-note">You bring the people. We’ll take care of the plans.</p>
+                </div>
+                <div class="hero-art" role="img" aria-label="Illustration of a warm Indian celebration with marigold garlands and a decorated stage">
+                    <div class="art-sun"></div>
+                    <div class="art-arch art-arch-back"></div>
+                    <div class="art-arch art-arch-front"></div>
+                    <div class="art-stage"></div>
+                    <div class="art-garland garland-one"></div>
+                    <div class="art-garland garland-two"></div>
+                    <div class="art-flower flower-one">✿</div>
+                    <div class="art-flower flower-two">✿</div>
+                    <div class="art-flower flower-three">✿</div>
+                    <div class="art-candle candle-one"></div>
+                    <div class="art-candle candle-two"></div>
+                    <div class="art-caption">your people<br>your kind of day</div>
+                </div>
+                <p class="hero-side-note">A GOOD DAY, SHARED</p>
+            </div>
+        </section>
+
+        <section class="celebrations-section" id="celebrations">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">A FEW REASONS TO GET EVERYONE TOGETHER</p>
+                        <h2>What’s the <em>occasion?</em></h2>
+                    </div>
+                    <p class="section-aside">Big day, small gathering, or<br>something in between.</p>
+                </div>
+
+                <div class="celebration-toolbar">
+                    <label class="event-search">
+                        <span class="visually-hidden">Search celebrations</span>
+                        <span aria-hidden="true">⌕</span>
+                        <input id="eventSearch" type="search" placeholder="Search celebrations">
+                    </label>
+                    <div class="event-filters" id="eventFilters" aria-label="Filter by celebration type">
+                        <button class="filter-chip is-active" type="button" data-category="All" aria-pressed="true">All celebrations</button>
+                        <button class="filter-chip" type="button" data-category="Wedding" aria-pressed="false">Weddings</button>
+                        <button class="filter-chip" type="button" data-category="Birthday" aria-pressed="false">Birthdays</button>
+                        <button class="filter-chip" type="button" data-category="Engagement" aria-pressed="false">Engagements</button>
+                        <button class="filter-chip" type="button" data-category="Farewell" aria-pressed="false">Farewells</button>
+                    </div>
+                </div>
+
+                <p class="results-count" id="resultsCount" aria-live="polite"></p>
+                <div class="row g-4" id="celebrationGrid"></div>
+                <div class="empty-state d-none" id="emptyState">
+                    <p class="empty-mark" aria-hidden="true">✿</p>
+                    <h3>Nothing by that name just yet.</h3>
+                    <p>Try another search or choose a different celebration.</p>
+                </div>
+                <p class="price-note">Planning costs vary with the venue, guest list and what you have in mind.</p>
+            </div>
+        </section>
+
+        <section class="our-way-section" id="our-way">
+            <div class="container our-way-inner">
+                <div class="our-way-title">
+                    <p class="eyebrow">A LITTLE ABOUT HOW WE WORK</p>
+                    <h2>Good plans.<br><em>Room to enjoy.</em></h2>
+                </div>
+                <p class="our-way-copy">No two families celebrate the same way. We’ll listen first, then help with the parts you’d rather not juggle yourself.</p>
+                <div class="steps-row">
+                    <article class="step-card">
+                        <span class="step-number">01</span>
+                        <h3>Have a chat</h3>
+                        <p>Tell us what you’re celebrating, where, and roughly how many people are coming.</p>
+                    </article>
+                    <article class="step-card">
+                        <span class="step-number">02</span>
+                        <h3>Work out the details</h3>
+                        <p>We’ll talk through the venue, food, decor and budget together.</p>
+                    </article>
+                    <article class="step-card">
+                        <span class="step-number">03</span>
+                        <h3>Enjoy the day</h3>
+                        <p>We’ll help keep things on track, so you can spend time with your guests.</p>
+                    </article>
+                </div>
+                <div class="closing-note">
+                    <span aria-hidden="true">✿</span>
+                    <p>Planning celebrations across India, one gathering at a time.</p>
+                    <button class="text-link" type="button" data-open-planner>Talk through your plans <span aria-hidden="true">→</span></button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="navbar-brand" href="#top"><span class="brand-flower" aria-hidden="true">✿</span> magizh<span class="brand-period">.</span></a>
+            <p>Wedding and event planning across India. &nbsp;© <span id="currentYear"></span> Magizh &amp; Co.</p>
+            <a href="#top" class="footer-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="plannerModal" tabindex="-1" aria-labelledby="plannerModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content planner-modal-content">
+                <div class="modal-header">
+                    <div>
+                        <p class="eyebrow mb-1">LET’S MAKE A PLAN</p>
+                        <h2 class="modal-title" id="plannerModalTitle">Tell us about your day</h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="plannerFormView">
+                        <p class="form-intro">A few details help us get started. No big decisions needed yet.</p>
+                        <form id="plannerForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label" for="guestName">Your name</label>
+                                    <input class="form-control" id="guestName" name="name" type="text" maxlength="100" autocomplete="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="guestPhone">Phone number</label>
+                                    <input class="form-control" id="guestPhone" name="phone" type="tel" inputmode="tel" minlength="8" maxlength="18" autocomplete="tel" placeholder="+91" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="eventType">What are we celebrating?</label>
+                                    <select class="form-select" id="eventType" name="event_type" required>
+                                        <option value="">Choose an occasion</option>
+                                        <option>Wedding</option>
+                                        <option>Birthday</option>
+                                        <option>Engagement</option>
+                                        <option>Farewell</option>
+                                        <option>Something else</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="eventCity">City</label>
+                                    <input class="form-control" id="eventCity" name="city" type="text" maxlength="80" placeholder="e.g. Jaipur" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="eventDate">Date (if you know it)</label>
+                                    <input class="form-control" id="eventDate" name="date" type="date">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="guestCount">Rough guest count</label>
+                                    <select class="form-select" id="guestCount" name="guest_count" required>
+                                        <option value="">Choose a range</option>
+                                        <option>Under 50</option>
+                                        <option>50–150</option>
+                                        <option>150–300</option>
+                                        <option>300+</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="eventNote">Anything else we should know? <span class="optional">(optional)</span></label>
+                                    <textarea class="form-control" id="eventNote" name="note" rows="3" maxlength="500" placeholder="A venue you love, a colour you have in mind, or just 'not sure yet'"></textarea>
+                                </div>
+                            </div>
+                            <button class="button button-dark w-100 planner-submit" type="submit">Review my details <span aria-hidden="true">→</span></button>
+                        </form>
+                    </div>
+                    <div class="planner-confirmation d-none" id="plannerConfirmation" role="status" aria-live="polite">
+                        <p class="success-mark" aria-hidden="true">✓</p>
+                        <p class="eyebrow">A GOOD PLACE TO START</p>
+                        <h3 id="confirmationHeading"></h3>
+                        <p id="confirmationMessage"></p>
+                        <button class="button button-dark" type="button" data-bs-dismiss="modal">Done</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/app.js"></script>
+</body>
+</html>
