@@ -2,6 +2,10 @@
 
 A simple, static event-planning website for Indian celebrations. Built with HTML, CSS, JavaScript and Bootstrap.
 
+## Live site
+
+https://magizh-events-preview.vercel.app/
+
 ## Celebration types
 
 - Weddings, including mehendi, sangeet, ceremony and reception planning
